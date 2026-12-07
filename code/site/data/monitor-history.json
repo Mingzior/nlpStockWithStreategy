@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "Fuyao REST API",
-  "sourceFetchedAt": "2026-12-04T03:20:03.701167+00:00",
-  "sourceAsOf": "1796354403000",
-  "checkedAt": "2026-12-04T03:20:03.743780+00:00",
+  "sourceFetchedAt": "2026-12-07T11:46:01.518649+00:00",
+  "sourceAsOf": "1796643960000",
+  "checkedAt": "2026-12-07T11:46:01.566933+00:00",
   "snapshotUrl": "https://github.com/Mingzior/nlpStockWithStreategy/blob/main/code/site/data/stocks.json",
   "strategies": [
     {
@@ -25,7 +25,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 22.964563,
+              "value": 23.322878,
               "result": "pass"
             }
           ]
@@ -38,7 +38,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 23.623311,
+              "value": 24.467114,
               "result": "pass"
             }
           ]
@@ -51,7 +51,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 10.069089,
+              "value": 10.216056,
               "result": "pass"
             }
           ]
@@ -64,7 +64,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 6.895311,
+              "value": 7.000885,
               "result": "pass"
             }
           ]
@@ -77,7 +77,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 14.803988,
+              "value": 15.14808,
               "result": "pass"
             }
           ]
