@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "Fuyao REST API",
-  "sourceFetchedAt": "2026-12-09T15:05:09.368231+00:00",
-  "sourceAsOf": "1796828708000",
-  "checkedAt": "2026-12-09T15:05:09.414951+00:00",
+  "sourceFetchedAt": "2026-12-10T16:58:44.499550+00:00",
+  "sourceAsOf": "1796921923000",
+  "checkedAt": "2026-12-10T16:58:44.547355+00:00",
   "snapshotUrl": "https://github.com/Mingzior/nlpStockWithStreategy/blob/main/code/site/data/stocks.json",
   "strategies": [
     {
@@ -25,21 +25,21 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 23.172553,
+              "value": 23.210895,
               "result": "pass"
             }
           ]
         },
         "000858.SZ": {
           "name": "五粮液",
-          "status": "included",
+          "status": "excluded",
           "checks": [
             {
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 24.518061,
-              "result": "pass"
+              "value": 25.231314,
+              "result": "fail"
             }
           ]
         },
@@ -64,7 +64,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 7.02068,
+              "value": 7.005833,
               "result": "pass"
             }
           ]
@@ -77,13 +77,20 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 14.889207,
+              "value": 14.91815,
               "result": "pass"
             }
           ]
         }
       },
-      "changes": [],
+      "changes": [
+        {
+          "code": "000858.SZ",
+          "name": "五粮液",
+          "before": "included",
+          "after": "excluded"
+        }
+      ],
       "baseline": "comparable"
     }
   ],
