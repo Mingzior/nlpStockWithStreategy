@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "Fuyao REST API",
-  "sourceFetchedAt": "2026-12-11T18:23:22.563801+00:00",
-  "sourceAsOf": "1797013401000",
-  "checkedAt": "2026-12-11T18:23:22.614127+00:00",
+  "sourceFetchedAt": "2026-12-14T17:42:07.657323+00:00",
+  "sourceAsOf": "1797270126000",
+  "checkedAt": "2026-12-14T17:42:07.705345+00:00",
   "snapshotUrl": "https://github.com/Mingzior/nlpStockWithStreategy/blob/main/code/site/data/stocks.json",
   "strategies": [
     {
@@ -25,21 +25,21 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 23.46164,
+              "value": 23.428167,
               "result": "pass"
             }
           ]
         },
         "000858.SZ": {
           "name": "五粮液",
-          "status": "included",
+          "status": "excluded",
           "checks": [
             {
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 24.712295,
-              "result": "pass"
+              "value": 25.062553,
+              "result": "fail"
             }
           ]
         },
@@ -51,7 +51,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 10.100319,
+              "value": 10.067252,
               "result": "pass"
             }
           ]
@@ -64,7 +64,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 7.012432,
+              "value": 7.068518,
               "result": "pass"
             }
           ]
@@ -77,7 +77,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 14.711846,
+              "value": 14.790679,
               "result": "pass"
             }
           ]
@@ -87,8 +87,8 @@
         {
           "code": "000858.SZ",
           "name": "五粮液",
-          "before": "excluded",
-          "after": "included"
+          "before": "included",
+          "after": "excluded"
         }
       ],
       "baseline": "comparable"
