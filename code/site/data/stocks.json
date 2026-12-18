@@ -4,8 +4,8 @@
   "sourceDocsUrl": "https://fuyao.aicubes.cn/docs/api-reference/valuations/",
   "sourceApiPath": "/api/a-share/valuations/snapshot",
   "sourceDisclosure": "sourceRecord 为接口响应中选取的原始字段；可公开点击的原数据库逐证券记录地址尚未验证，不能将 API 文档冒充原始记录。",
-  "asOf": "1797496614000",
-  "fetchedAt": "2026-12-17T08:36:54.998424+00:00",
+  "asOf": "1797582538000",
+  "fetchedAt": "2026-12-18T08:28:59.054494+00:00",
   "scope": "5只预设A股中的有效记录，不代表全市场",
   "metrics": {
     "pe": {
@@ -23,21 +23,21 @@
     {
       "sourceRecord": {
         "thscode": "600519.SH",
-        "name": "贵州茅台",
-        "pe_ttm": 23.005188,
-        "pb_mrq": 6.96936
+        "name": "XD贵州茅",
+        "pe_ttm": 23.072742,
+        "pb_mrq": 6.989825
       },
       "sourceEndpoint": "/api/a-share/valuations/snapshot",
       "code": "600519.SH",
-      "name": "贵州茅台",
+      "name": "XD贵州茅",
       "industry": "行业信息未验证",
       "metrics": {
         "revenue_growth": null,
         "net_profit_growth": null,
         "roe": null,
         "gross_margin": null,
-        "pe": 23.005188,
-        "pb": 6.96936,
+        "pe": 23.072742,
+        "pb": 6.989825,
         "debt_ratio": null,
         "volatility_60d": null,
         "max_drawdown_1y": null
@@ -56,8 +56,8 @@
       "sourceRecord": {
         "thscode": "000858.SZ",
         "name": "五粮液",
-        "pe_ttm": 24.193276,
-        "pb_mrq": 2.490139
+        "pe_ttm": 24.247407,
+        "pb_mrq": 2.495711
       },
       "sourceEndpoint": "/api/a-share/valuations/snapshot",
       "code": "000858.SZ",
@@ -68,8 +68,8 @@
         "net_profit_growth": null,
         "roe": null,
         "gross_margin": null,
-        "pe": 24.193276,
-        "pb": 2.490139,
+        "pe": 24.247407,
+        "pb": 2.495711,
         "debt_ratio": null,
         "volatility_60d": null,
         "max_drawdown_1y": null
@@ -88,8 +88,8 @@
       "sourceRecord": {
         "thscode": "601318.SH",
         "name": "中国平安",
-        "pe_ttm": 9.821082,
-        "pb_mrq": 0.926911
+        "pe_ttm": 9.863335,
+        "pb_mrq": 0.930899
       },
       "sourceEndpoint": "/api/a-share/valuations/snapshot",
       "code": "601318.SH",
@@ -100,8 +100,8 @@
         "net_profit_growth": null,
         "roe": null,
         "gross_margin": null,
-        "pe": 9.821082,
-        "pb": 0.926911,
+        "pe": 9.863335,
+        "pb": 0.930899,
         "debt_ratio": null,
         "volatility_60d": null,
         "max_drawdown_1y": null
@@ -120,8 +120,8 @@
       "sourceRecord": {
         "thscode": "600036.SH",
         "name": "招商银行",
-        "pe_ttm": 6.967893,
-        "pb_mrq": 0.90126
+        "pe_ttm": 7.056971,
+        "pb_mrq": 0.912782
       },
       "sourceEndpoint": "/api/a-share/valuations/snapshot",
       "code": "600036.SH",
@@ -132,8 +132,8 @@
         "net_profit_growth": null,
         "roe": null,
         "gross_margin": null,
-        "pe": 6.967893,
-        "pb": 0.90126,
+        "pe": 7.056971,
+        "pb": 0.912782,
         "debt_ratio": null,
         "volatility_60d": null,
         "max_drawdown_1y": null
@@ -152,8 +152,8 @@
       "sourceRecord": {
         "thscode": "000333.SZ",
         "name": "美的集团",
-        "pe_ttm": 14.588866,
-        "pb_mrq": 3.112396
+        "pe_ttm": 14.710269,
+        "pb_mrq": 3.138297
       },
       "sourceEndpoint": "/api/a-share/valuations/snapshot",
       "code": "000333.SZ",
@@ -164,8 +164,8 @@
         "net_profit_growth": null,
         "roe": null,
         "gross_margin": null,
-        "pe": 14.588866,
-        "pb": 3.112396,
+        "pe": 14.710269,
+        "pb": 3.138297,
         "debt_ratio": null,
         "volatility_60d": null,
         "max_drawdown_1y": null
