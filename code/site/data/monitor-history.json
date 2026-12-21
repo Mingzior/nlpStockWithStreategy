@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "Fuyao REST API",
-  "sourceFetchedAt": "2026-12-18T08:28:59.054494+00:00",
-  "sourceAsOf": "1797582538000",
-  "checkedAt": "2026-12-18T08:28:59.246620+00:00",
+  "sourceFetchedAt": "2026-12-21T09:11:10.461607+00:00",
+  "sourceAsOf": "1797844269000",
+  "checkedAt": "2026-12-21T09:11:10.512693+00:00",
   "snapshotUrl": "https://github.com/Mingzior/nlpStockWithStreategy/blob/main/code/site/data/stocks.json",
   "strategies": [
     {
@@ -18,14 +18,14 @@
       ],
       "results": {
         "600519.SH": {
-          "name": "XD贵州茅",
+          "name": "贵州茅台",
           "status": "included",
           "checks": [
             {
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 23.072742,
+              "value": 22.836757,
               "result": "pass"
             }
           ]
@@ -38,7 +38,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 24.247407,
+              "value": 23.919438,
               "result": "pass"
             }
           ]
@@ -51,7 +51,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 9.863335,
+              "value": 9.88538,
               "result": "pass"
             }
           ]
@@ -64,7 +64,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 7.056971,
+              "value": 7.014081,
               "result": "pass"
             }
           ]
@@ -77,7 +77,7 @@
               "metric": "pe",
               "op": "<=",
               "threshold": 25,
-              "value": 14.710269,
+              "value": 14.521069,
               "result": "pass"
             }
           ]
